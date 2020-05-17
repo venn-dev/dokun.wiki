@@ -15,7 +15,7 @@
 * Kubernetes YAMLs too complicated
 * When one git pushes it will apply the changes and redeploy what is needs to.
 * The way to apply chages is to compare docker inspect output with the git repo, or check the filesystem for which git repos exist.
-* When user calls dokun create, commit a new configuration file, which includes
+* When user calls dokun create, dokun autocommits a new configuration file, which includes
     * app configuration
     * with commented out sections so that one doesn't have to remember the dokun format
     * one could also just edit the dokun.git repo directly
