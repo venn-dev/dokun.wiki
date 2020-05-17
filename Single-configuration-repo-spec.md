@@ -22,3 +22,21 @@
 * Secrets
     * [git-secret.io](https://git-secret.io/)
     * investigate if we could use the same dokun ssh key as encryption key
+
+Configuration TOML:
+```
+type = "service"
+name = "prod-api"
+ports = "3000"
+domains = [
+  "myapp.com",
+  "www.myapp.com"
+]
+
+[env]
+DATABASE_URL = "postgres://postgres:123@aws:prod-db"
+SECRET_KEY = "sq1$%1j%(%=kjn%n$%w8#d^svjgqopl+$$do@)fzb%0ae@y^^s"
+
+[volumes]
+"/home/dokun/assets-in-host" = "/assets-in-container"
+```
