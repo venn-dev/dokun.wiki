@@ -20,8 +20,9 @@
     * with commented out sections so that one doesn't have to remember the dokun format
     * one could also just edit the dokun.git repo directly
 * Secrets
-    * [git-secret.io](https://git-secret.io/)
-    * investigate if we could use the same dokun ssh key as encryption key
+    * Stored via https://github.com/FiloSottile/age using the RSA keys used for SSH.
+    * Secrets stored as age-encrypted files into .secrets directory, one file per secret. The name of the file is used when refering to the secrets in the environment section.
+    * dokun generates an RSA pair on setup that is used for encryption alongside developer keys.
 
 ## Configuration TOML
 
@@ -35,8 +36,8 @@ domains = [
 ]
 
 [env]
-DATABASE_URL = "postgres://postgres:123@aws:prod-db"
-SECRET_KEY = "sq1$%1j%(%=kjn%n$%w8#d^svjgqopl+$$do@)fzb%0ae@y^^s"
+DATABASE_URL.value = "postgres://postgres:123@aws:prod-db"
+SECRET_KEY.fromSecret = secretName
 
 [volumes]
 "/home/dokun/assets-in-host" = "/assets-in-container"
