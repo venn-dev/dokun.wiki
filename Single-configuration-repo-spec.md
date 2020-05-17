@@ -20,5 +20,5 @@
     * with commented out sections so that one doesn't have to remember the dokun format
     * one could also just edit the dokun.git repo directly
 * Secrets
-    * git-secret.io
+    * [git-secret.io](https://git-secret.io/)
     * investigate if we could use the same dokun ssh key as encryption key
