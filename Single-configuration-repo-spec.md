@@ -23,7 +23,8 @@
     * [git-secret.io](https://git-secret.io/)
     * investigate if we could use the same dokun ssh key as encryption key
 
-Configuration TOML:
+## Configuration TOML
+
 ```
 type = "service"
 name = "prod-api"
