@@ -27,7 +27,6 @@
 ## Configuration TOML
 
 ```
-type = "service"
 name = "prod-api"
 ports = "3000"
 domains = [
